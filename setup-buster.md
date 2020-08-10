@@ -1,12 +1,9 @@
-# setup buster
-
-
-## tasksel
+# tasksel
 
 - SSH Server
 - laptop
 
-## apt
+# apt
 
 ```
 # apt-get install vim sudo
