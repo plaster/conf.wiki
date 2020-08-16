@@ -22,3 +22,10 @@
 % git config --global user.email <address>
 % git config --global user.name <name>
 ```
+
+# locale
+
+```
+% echo 'en_US.UTF-8 UTF-8' | sudo tee -a /etc/locale.gen
+% sudo locale-gen
+```
