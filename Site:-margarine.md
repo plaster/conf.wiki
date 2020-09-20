@@ -17,4 +17,5 @@ refs https://www.server-world.info/query?os=Debian_10&p=virtualbox&f=3
       ```
       % sudo mount /dev/cdrom /media/cdrom
       % sudo ./VBoxLinuxAdditions.run
+      % sudo reboot
       ```
