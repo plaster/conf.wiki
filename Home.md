@@ -1,3 +1,9 @@
-このリポジトリの設定ファイルを手元適用するまでにやること
+このリポジトリの設定ファイルを手元適用するまでに / したあとにやること
 
-- [[setup buster]]
+# OS Layer
+
+- [[Setup Buster]]
+
+# VM Layer
+
+- [[site margarine]] VirtualBox Buster Guest on Windows 10 Host
