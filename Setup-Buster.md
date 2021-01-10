@@ -29,3 +29,13 @@
 % echo 'en_US.UTF-8 UTF-8' | sudo tee -a /etc/locale.gen
 % sudo locale-gen
 ```
+
+# applications
+
+```
+# apt-get install curl
+# apt-get install nodejs
+# apt-get install nginx
+# apt-get install gauche
+# apt-get install autoconf automake libtool autoconf-doc libtool-doc
+```
