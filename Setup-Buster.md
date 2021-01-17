@@ -38,4 +38,5 @@
 # apt-get install nginx
 # apt-get install gauche
 # apt-get install autoconf automake libtool autoconf-doc libtool-doc
+# apt-get install info
 ```
